@@ -1,7 +1,7 @@
 # vroom — Kokkos RM-Synthesis + RM-CLEAN
 
 <p align="center">
-  <img src="assets/cat-driving-serious.gif" width="380"/>
+  <img src="assets/cat-driving-serious.gif" width="400"/>
 </p>
 
 Fast, portable RM-synthesis and Hogbom RM-CLEAN for radio polarimetry. Uses a custom NUFFT (Type-1, batched) so non-uniform λ² spacing costs O(N log N) instead of O(N²). Runs on CPU (OpenMP) or GPU (CUDA/HIP) from a single codebase via Kokkos — no code changes required to switch backends.
