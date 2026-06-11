@@ -1,0 +1,44 @@
+# Build directories and artifacts
+build/
+build_cuda/
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Generated files
+vroom_kokkos
+.codex
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test/temporary files
+test_*.fits
+test_*.txt
+test_mask.fits
+test_weights.txt
+test_frequencies.txt
+*.pyc
+__pycache__/
+
+# Output directories
+outputs/
+results/
+*.ms/
+
+# Machine-specific benchmark dumps
+bench_kokkos_results.json
+
+# Dependencies (if using system or external installs)
+.pixi/
